@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+.borderCheck{
+  border: 1px red solid;
+}

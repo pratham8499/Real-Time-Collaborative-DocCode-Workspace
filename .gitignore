@@ -1,0 +1,8 @@
+.env
+node_modules
+package-lock.json
+
+backend/public/
+backend/package-lock.json
+backend/storage/
+frontend/dist/
